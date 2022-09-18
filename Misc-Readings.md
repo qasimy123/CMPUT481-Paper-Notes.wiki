@@ -7,3 +7,4 @@
 
 * [Ref](https://github.com/theanalyst/awesome-distributed-systems)
 * [MIT Lectures](https://www.youtube.com/playlist?list=PLrw6a1wE39_tb2fErI4-WkMbsvGQk9_UB)
+* [Consistency Hashing](https://dl.acm.org/doi/pdf/10.1145/258533.258660)
